@@ -3,24 +3,111 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Detectores de Chuva</title>
+    <title>Detector de Chuva</title>
 </head>
 
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: rgb(215, 249, 241);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fundo {
+        width: 420px;
+        padding: 25px;
+        text-align: center;
+        background: rgb(175, 188, 136);
+        border: 2px solid rgb(97, 139, 74);
+        border-radius: 12px;
+    }
+
+    .titulo,
+    .aluno {
+        border: 2px solid rgb(97, 139, 74);;
+        border-radius: 8px;
+        padding: 14px;
+        color: rgb(122, 160, 149);
+        font-weight: bold;
+    }
+
+    .titulo {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+        background-color: #D7F9F1;
+        color: rgb(89, 74, 38);
+    }
+
+    .medidores {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 30px;
+    }
+
+    .circulo {
+        width: 110px;
+        height: 110px;
+        border: 3px solid rgb(89, 74, 38);
+        border-radius: 50%;
+        background: rgb(215, 249, 241);
+        color: rgb(122, 160, 149);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .identificacao {
+        color: rgb(64, 83, 27);
+        font-size: 1rem;
+        font-weight: bold;
+    }
+
+    .aluno {
+        font-size: 1rem;
+        background-color: rgb(115, 95, 61);
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+</style>
+
 <body>
-    <style>
-        .botao {
-            color: rgb(67, 165, 168);
-        }
-    </style>
 
     <div class="fundo">
-        <div class="titulo"/>
+
+        <header class="titulo">clima::casulo</header>
 
         <div class="medidores">
-            <h1>Temperatura</h1>
-            <h1>Umidade</h1>
+            <div>
+                <div class="circulo">
+                    <span id="valorTemperatura">20</span>
+                    <span class="un">C°</span>
+                </div>
+                <div class="identificacao">temperatura</div>
+                <div class="identificacao" id="portaTemperatura">PID 4</div>
+            </div>
+
+            <div>
+                <div class="circulo">
+                    <span id="valorUmidade">68</span>
+                    <span class="un">%</span>
+                </div>
+                <div class="identificacao">umidade</div>
+                <div class="identificacao" id="portaUmidade">PID 6</div>
+            </div>
+
         </div>
-        <h3>este site está em desenvolvimento por gael r scheffer</h3>
+
+        <footer class="aluno">
+            gael r scheffer <br>
+            julho de 2026
+        </footer>
+
     </div>
 </body>
 
